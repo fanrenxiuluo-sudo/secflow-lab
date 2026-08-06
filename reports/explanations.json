@@ -1,0 +1,82 @@
+[
+  {
+    "row_index": 1,
+    "prediction": 1,
+    "probability_attack": 1.0,
+    "top_features": [
+      [
+        "num__dst_bytes",
+        0.13128545699454336
+      ],
+      [
+        "num__logged_in",
+        0.11615853029001966
+      ],
+      [
+        "num__src_bytes",
+        0.1015851779777881
+      ],
+      [
+        "num__dst_host_srv_count",
+        0.08363150850126148
+      ],
+      [
+        "num__srv_serror_rate",
+        0.07990507351515273
+      ],
+      [
+        "num__dst_host_srv_serror_rate",
+        0.05533570045683524
+      ],
+      [
+        "num__diff_srv_rate",
+        0.048132243768462896
+      ],
+      [
+        "num__serror_rate",
+        0.04048994835816407
+      ]
+    ],
+    "llm_prompt": "You are a junior SOC analyst assistant.\nA classical ML model (random_forest) scored a network-flow record as: ATTACK / anomalous (confidence 100.00%).\n\nTop contributing features (heuristic, not SHAP):\n- num__dst_bytes: contribution≈0.1313\n- num__logged_in: contribution≈0.1162\n- num__src_bytes: contribution≈0.1016\n- num__dst_host_srv_count: contribution≈0.0836\n- num__srv_serror_rate: contribution≈0.0799\n- num__dst_host_srv_serror_rate: contribution≈0.0553\n- num__diff_srv_rate: contribution≈0.0481\n- num__serror_rate: contribution≈0.0405\n\nWrite in Chinese:\n1) 两句话说明为什么这条记录可疑或正常\n2) 建议的下一步核查动作（2–3 条，可操作）\n3) 需要额外哪些日志才能确认（如 DNS、HTTP、主机进程）\nAvoid claiming certainty; flag uncertainty.\n"
+  },
+  {
+    "row_index": 2,
+    "prediction": 1,
+    "probability_attack": 1.0,
+    "top_features": [
+      [
+        "num__dst_host_srv_count",
+        0.14553755628482792
+      ],
+      [
+        "num__dst_bytes",
+        0.13128545699454336
+      ],
+      [
+        "num__logged_in",
+        0.11615853029001966
+      ],
+      [
+        "num__src_bytes",
+        0.10085038761295251
+      ],
+      [
+        "num__dst_host_srv_diff_host_rate",
+        0.08078583768884445
+      ],
+      [
+        "num__dst_host_same_src_port_rate",
+        0.04165625456885317
+      ],
+      [
+        "num__dst_host_diff_srv_rate",
+        0.03426746752528437
+      ],
+      [
+        "num__duration",
+        0.0318625037232602
+      ]
+    ],
+    "llm_prompt": "You are a junior SOC analyst assistant.\nA classical ML model (random_forest) scored a network-flow record as: ATTACK / anomalous (confidence 100.00%).\n\nTop contributing features (heuristic, not SHAP):\n- num__dst_host_srv_count: contribution≈0.1455\n- num__dst_bytes: contribution≈0.1313\n- num__logged_in: contribution≈0.1162\n- num__src_bytes: contribution≈0.1009\n- num__dst_host_srv_diff_host_rate: contribution≈0.0808\n- num__dst_host_same_src_port_rate: contribution≈0.0417\n- num__dst_host_diff_srv_rate: contribution≈0.0343\n- num__duration: contribution≈0.0319\n\nWrite in Chinese:\n1) 两句话说明为什么这条记录可疑或正常\n2) 建议的下一步核查动作（2–3 条，可操作）\n3) 需要额外哪些日志才能确认（如 DNS、HTTP、主机进程）\nAvoid claiming certainty; flag uncertainty.\n"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-08-06 13:03 UTC",
+  "dataset": "sample",
+  "n_rows": 280,
+  "attack_ratio": 0.42857142857142855,
+  "best_model_f1": "logreg",
+  "metrics": {
+    "logreg": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "decision_tree": {
+      "accuracy": 0.982143,
+      "precision": 0.96,
+      "recall": 1.0,
+      "f1": 0.979592
+    },
+    "random_forest": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "mlp": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  }
+}
